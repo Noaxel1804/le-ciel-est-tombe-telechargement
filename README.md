@@ -41,10 +41,12 @@ Il faut bien que quelqu'un range.
 | --- | --- |
 | ⭐ **Un million d'étoiles** | Toutes posées dans le monde, à ramasser une par une ou par brassées |
 | 🌌 **55 constellations** | 48 à compléter dans 8 familles, et 7 secrètes |
-| 🗺️ **25 lieux à découvrir** | Un marché, un belvédère, un cercle de pierres, un phare, quatre îlots au bout de ponts de corde |
+| 🗺️ **25 lieux à découvrir** | Un marché, un phare, quatre îlots au bout de ponts de corde, et une carte qui se remplit avec toi |
 | 🌳 **47 compétences** | Six branches, de la collecte à l'exploration |
-| 🎐 **12 événements** | Averses d'étoiles, soucoupe, colporteur, porte sans mur, facteur très en retard |
-| 🐇 **Des lapins à attraper** | Quatre pelages, et chacun laisse quelque chose |
+| ✨ **7 pouvoirs** | Une vague, une patte de chat géante, un trou noir, une éclipse... et un dernier, à la fin |
+| 🎐 **17 événements** | Averses d'étoiles, soucoupe, porte sans mur, et une baleine dans les nuages |
+| 📷 **Un appareil photo** | Filtres, trépied, 18 défis et un album |
+| 🐇 **Des lapins à attraper** | Six pelages, et chacun laisse quelque chose |
 | 📜 **Une histoire** | 18 quêtes principales, des quêtes à côté, et des habitants qui ont tous leur avis sur le chat |
 
 <table>
@@ -55,6 +57,14 @@ Il faut bien que quelqu'un range.
   <tr>
     <td><img src="images/mur.jpg" alt="La salle ronde du mur des constellations"><br><sub>Le mur des constellations.</sub></td>
     <td><img src="images/camp.jpg" alt="Un campement avec une tente et un feu, dans la forêt"><br><sub>Le camp des veilleurs.</sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/baleine.jpg" alt="Une baleine translucide passe au-dessus du jardin"><br><sub>La baleine des nuages. Elle ne passe pas souvent.</sub></td>
+    <td><img src="images/eclipse.jpg" alt="La Lune éclipsée au-dessus d'un champ d'étoiles"><br><sub>L'Éclipse, un des sept pouvoirs.</sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/reveil.jpg" alt="Une colonne de lumière et des aurores au-dessus de l'observatoire"><br><sub>Le dernier pouvoir. On ne t'en dit pas plus.</sub></td>
+    <td><img src="images/carte.jpg" alt="La carte de l'île dans le carnet"><br><sub>La carte, dans le carnet.</sub></td>
   </tr>
   <tr>
     <td><img src="images/marche.jpg" alt="Des étals et une charrette"><br><sub>Le marché de minuit.</sub></td>
@@ -80,11 +90,12 @@ Il faut bien que quelqu'un range.
 | Clic | Attraper, ranger, acheter |
 | <kbd>E</kbd> | Parler, lire, utiliser |
 | Molette | Changer d'outil |
-| <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> | Pouvoirs |
+| <kbd>1</kbd> à <kbd>7</kbd> | Pouvoirs |
+| <kbd>M</kbd> / <kbd>P</kbd> | Carte / appareil photo |
 | <kbd>V</kbd> | Se voir de dos |
 | <kbd>H</kbd> | Rentrer au Jardin |
 | <kbd>K</kbd> / <kbd>Tab</kbd> | Compétences / carnet |
-| <kbd>F11</kbd> / <kbd>F3</kbd> / <kbd>M</kbd> | Plein écran / compteur d'images / son |
+| <kbd>F11</kbd> / <kbd>F3</kbd> / <kbd>N</kbd> | Plein écran / compteur d'images / son |
 
 ## Questions
 
@@ -103,7 +114,7 @@ Dans `%APPDATA%\jeu.lecielesttombe\sauvegardes`, à l'écart du jeu : une mise �
 <details>
 <summary><b>Ça rame, ou ça chauffe</b></summary>
 
-Dans les Réglages, essaie la qualité « Faible » ou la priorité « Fluidité ». Si le ventilateur s'emballe, coche « Se caler sur l'écran ».
+Dans les Réglages, essaie la qualité « Faible » ou la priorité « Fluidité ». Si le ventilateur s'emballe, coche « Rester à 60 images par seconde ».
 </details>
 
 <details>
