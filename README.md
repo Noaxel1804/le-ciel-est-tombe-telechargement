@@ -42,12 +42,11 @@ Il faut bien que quelqu'un range.
 | ⭐ **Un million d'étoiles** | Toutes posées dans le monde, à ramasser une par une ou par brassées |
 | 🌌 **55 constellations** | 48 à compléter dans 8 familles, et 7 secrètes |
 | 🗺️ **25 lieux à découvrir** | Un marché, un phare, quatre îlots au bout de ponts de corde, et une carte qui se remplit avec toi |
-| 🌳 **47 compétences** | Six branches, de la collecte à l'exploration |
+| 🌳 **93 compétences** | Six branches, des carrefours où choisir, et des compétences rares entre deux branches |
 | ✨ **7 pouvoirs** | Une vague, une patte de chat géante, un trou noir, une éclipse... et un dernier, à la fin |
 | 🎐 **17 événements** | Averses d'étoiles, soucoupe, porte sans mur, et une baleine dans les nuages |
-| 📷 **Un appareil photo** | Filtres, trépied, 18 défis et un album |
 | 🐇 **Des lapins à attraper** | Six pelages, et chacun laisse quelque chose |
-| 📜 **Une histoire** | 18 quêtes principales, des quêtes à côté, et des habitants qui ont tous leur avis sur le chat |
+| 📜 **Une histoire** | 20 quêtes principales, une vraie fin, des quêtes à côté, et des habitants qui ont tous leur avis sur le chat |
 
 <table>
   <tr>
@@ -91,7 +90,7 @@ Il faut bien que quelqu'un range.
 | <kbd>E</kbd> | Parler, lire, utiliser |
 | Molette | Changer d'outil |
 | <kbd>1</kbd> à <kbd>7</kbd> | Pouvoirs |
-| <kbd>M</kbd> / <kbd>P</kbd> | Carte / appareil photo |
+| <kbd>M</kbd> | Carte |
 | <kbd>V</kbd> | Se voir de dos |
 | <kbd>H</kbd> | Rentrer au Jardin |
 | <kbd>K</kbd> / <kbd>Tab</kbd> | Compétences / carnet |
