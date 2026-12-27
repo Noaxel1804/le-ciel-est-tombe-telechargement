@@ -47,10 +47,15 @@ Il faut bien que quelqu'un range.
 | 🎐 **17 événements** | Averses d'étoiles, soucoupe, porte sans mur, et une baleine dans les nuages |
 | 🚪 **Une île qui se réveille** | Tes constellations changent le monde, et sept cachettes ne sont sur aucune carte |
 | 🏠 **Chez toi** | Une maison où tes découvertes s'installent, et une statue qui se construit avec tes étoiles |
+| 🛷 **Une montagne** | Un sentier de lanternes, un refuge, une luge sans freins, et une échelle qui ne va nulle part. Pour l'instant |
 | 🐇 **Des lapins à attraper** | Six pelages, et chacun laisse quelque chose |
-| 📜 **Une histoire** | 20 quêtes principales, une vraie fin, des quêtes à côté, et des habitants qui ont tous leur avis sur le chat |
+| 📜 **Une histoire** | 22 quêtes principales, une vraie fin, des quêtes à côté, et des habitants qui ont tous leur avis sur le chat |
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/montagne.jpg" alt="Un refuge en rondins et une luge, au bord d'un sentier de neige"><br><sub>Le refuge. Quelqu'un entretient le feu, personne ne dit qui.</sub></td>
+    <td width="50%"><img src="images/sommet.jpg" alt="Une grande échelle dressée au sommet, sous les constellations"><br><sub>L'échelle du sommet.</sub></td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/maison.jpg" alt="Une chambre avec un feu, une fenêtre ronde et un mobile de planètes"><br><sub>Chez toi. Le lapin s'est installé tout seul.</sub></td>
     <td width="50%"><img src="images/statue.jpg" alt="Une statue sur son socle entre la gare et l'observatoire"><br><sub>La statue, une fois finie. Elle n'est pas très ressemblante.</sub></td>
