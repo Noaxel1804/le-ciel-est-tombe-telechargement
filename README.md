@@ -42,14 +42,19 @@ Il faut bien que quelqu'un range.
 | ⭐ **Un million d'étoiles** | Toutes posées dans le monde, à ramasser une par une ou par brassées |
 | 🌌 **55 constellations** | 48 à compléter dans 8 familles, et 7 secrètes |
 | 🗺️ **25 lieux à découvrir** | Un marché, un phare, quatre îlots au bout de ponts de corde, et une carte qui se remplit avec toi |
-| 🌳 **93 compétences** | Six branches, des carrefours où choisir, et des compétences rares entre deux branches |
+| 🌳 **101 compétences** | Six branches, des carrefours où choisir, et des compétences rares entre deux branches |
 | ✨ **7 pouvoirs** | Une vague, une patte de chat géante, un trou noir, une éclipse... et un dernier, à la fin |
 | 🎐 **17 événements** | Averses d'étoiles, soucoupe, porte sans mur, et une baleine dans les nuages |
 | 🚪 **Une île qui se réveille** | Tes constellations changent le monde, et sept cachettes ne sont sur aucune carte |
+| 🏠 **Chez toi** | Une maison où tes découvertes s'installent, et une statue qui se construit avec tes étoiles |
 | 🐇 **Des lapins à attraper** | Six pelages, et chacun laisse quelque chose |
 | 📜 **Une histoire** | 20 quêtes principales, une vraie fin, des quêtes à côté, et des habitants qui ont tous leur avis sur le chat |
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/maison.jpg" alt="Une chambre avec un feu, une fenêtre ronde et un mobile de planètes"><br><sub>Chez toi. Le lapin s'est installé tout seul.</sub></td>
+    <td width="50%"><img src="images/statue.jpg" alt="Une statue sur son socle entre la gare et l'observatoire"><br><sub>La statue, une fois finie. Elle n'est pas très ressemblante.</sub></td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/cerf.jpg" alt="Un cerf lumineux au milieu des étoiles"><br><sub>Le cerf d'étoiles. Il veut te montrer quelque chose.</sub></td>
     <td width="50%"><img src="images/lapin.jpg" alt="Un lapin doré avec une étoile sur le front"><br><sub>Le lapin doré. Il n'a pas le temps.</sub></td>
