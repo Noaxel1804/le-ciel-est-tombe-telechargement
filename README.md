@@ -45,6 +45,7 @@ Il faut bien que quelqu'un range.
 | 🌳 **93 compétences** | Six branches, des carrefours où choisir, et des compétences rares entre deux branches |
 | ✨ **7 pouvoirs** | Une vague, une patte de chat géante, un trou noir, une éclipse... et un dernier, à la fin |
 | 🎐 **17 événements** | Averses d'étoiles, soucoupe, porte sans mur, et une baleine dans les nuages |
+| 🚪 **Une île qui se réveille** | Tes constellations changent le monde, et sept cachettes ne sont sur aucune carte |
 | 🐇 **Des lapins à attraper** | Six pelages, et chacun laisse quelque chose |
 | 📜 **Une histoire** | 20 quêtes principales, une vraie fin, des quêtes à côté, et des habitants qui ont tous leur avis sur le chat |
 
